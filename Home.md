@@ -40,7 +40,7 @@ blockcmp() 함수
 	{
                 printf("The two file sizes are the same\n\n");
 	}
-   	printf("text2 is bigger\n\n");}
+   	printf("text2 is bigger\n\n");
 timecmp() 함수
 - 기능: 두 파일의 수정 시간을 비교하는 함수입니다.
 - if((int)stat1.st_blocks > (int)stat2.st_blocks)
@@ -48,4 +48,4 @@ timecmp() 함수
         else if((int)stat1.st_blocks == (int)stat2.st_blocks)
 		printf("The two file block sizes are the same\n\n");
 	else
-		printf("text2 is bigger\n\n");}
+		printf("text2 is bigger\n\n");

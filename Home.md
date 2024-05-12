@@ -23,26 +23,26 @@
 
 ## 기반 기술 조사
 
-###stat() 함수
+stat() 함수
 -기능: 파일의 상태 정보를 가져오는 함수로, 파일의 크기, 권한, 수정 시간 등 다양한 메타데이터를 얻을 수 있습니다.
 int stat(const char *pathname, struct stat *statbuf);
 
-###localtime() 함수
-###기능: 시간 정보를 가져와서 지역 시간(년, 월, 일, 시간, 분, 초)으로 변환해주는 함수입니다.
-###struct tm *localtime(const time_t *timep);
+localtime() 함수
+기능: 시간 정보를 가져와서 지역 시간(년, 월, 일, 시간, 분, 초)으로 변환해주는 함수입니다.
+struct tm *localtime(const time_t *timep);
 
-###blockcmp() 함수
-###기능: 두 파일의 블록 수를 비교하는 함수입니다.
-###if((int)stat1.st_size > (int)stat2.st_size)
-###   printf("text1 is bigger\n\n");
-###         else{
-###        if((int)stat1.st_size == (int)stat2.st_size)
-###	{
-###                printf("The two file sizes are the same\n\n");
-###	}
-###   	printf("text2 is bigger\n\n");
-###
-###        }
+blockcmp() 함수
+기능: 두 파일의 블록 수를 비교하는 함수입니다.
+if((int)stat1.st_size > (int)stat2.st_size)
+   printf("text1 is bigger\n\n");
+         else{
+        if((int)stat1.st_size == (int)stat2.st_size)
+	{
+                printf("The two file sizes are the same\n\n");
+	}
+   	printf("text2 is bigger\n\n");
+
+        }
 timecmp() 함수
 기능: 두 파일의 수정 시간을 비교하는 함수입니다.
 동작:

@@ -23,7 +23,7 @@
 
 ## 기반 기술 조사
 
-stat() 함수
+### stat() 함수
 - 기능: 파일의 상태 정보를 가져오는 함수로, 파일의 크기, 권한, 수정 시간 등 다양한 메타데이터를 얻을 수 있습니다.
 - int stat(const char *pathname, struct stat *statbuf);
 
